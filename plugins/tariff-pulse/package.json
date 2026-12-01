@@ -22,7 +22,7 @@
   },
   "files": ["src"],
   "dependencies": {
-    "@opencode/plugin": "^2.4.0"
+    "@opencode/plugin": "^2.4.3"
   },
   "peerDependencies": {
     "@opentui/core": ">=0.9.4",

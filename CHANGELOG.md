@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Both plugins: verified on OpenCode `2.4.3`. The dev dependencies and the plugin packages use `@opencode/plugin` `2.4.3`; no code changes were needed.
+
 ## [0.3.0] - 2026-11-23
 
 ### Changed

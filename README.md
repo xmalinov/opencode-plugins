@@ -3,7 +3,7 @@
 **English** · [Русский](README.ru.md)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![OpenCode](https://img.shields.io/badge/OpenCode-v2.4.0-6b5bff.svg)](https://opencode.ai)
+[![OpenCode](https://img.shields.io/badge/OpenCode-v2.4.3-6b5bff.svg)](https://opencode.ai)
 [![Status](https://img.shields.io/badge/status-beta-orange.svg)](#status)
 
 Two plugins for [OpenCode](https://opencode.ai) V2 that answer two cost questions inside the TUI:
